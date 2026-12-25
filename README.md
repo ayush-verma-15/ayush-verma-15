@@ -2,11 +2,11 @@
 
 I'm a **B.Tech CSE student at GLA University, Mathura (2027)**. I build web apps with React and Node.js, and I'm looking for a **full-stack or backend internship**.
 
-[Open my portfolio](https://ayush-verma-portfolio-henna.vercel.app/) · [Résumé](https://ayush-verma-portfolio-henna.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ayush-verma-58990928b/)
+[Open my portfolio](https://ayush-verma-portfolioo.vercel.app/) · [Résumé](https://ayush-verma-portfolioo.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ayush-verma-58990928b/)
 
 ## Three things I've built
 
-### [AyushOS](https://github.com/ayush-verma-15/Portfolio) · [Try it on your phone](https://ayush-verma-portfolio-henna.vercel.app/)
+### [AyushOS](https://github.com/ayush-verma-15/Portfolio) · [Try it on your phone](https://ayush-verma-portfolioo.vercel.app/)
 
 I wanted visitors to explore my work without losing their place. I built a pixel-art desktop with a window manager and keyboard search. The mini player and full player [share one audio element](https://github.com/ayush-verma-15/Portfolio/blob/main/components/desktop/MusicPlayer.tsx), so minimizing a window keeps the music playing.
 
