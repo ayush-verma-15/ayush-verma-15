@@ -25,9 +25,9 @@ test('Zero weeks, scaled heights, cap and incomplete data', () => {
 });
 
 test('Public activity excludes unsafe input and keeps surrounding text', () => {
-  const item = { public:true, type:'PushEvent', created_at:'2026-01-01T00:00:00Z', repo:{name:'demo/ok'} };
-  const log = activity([item,item,{...item,public:false,repo:{name:'hidden/repo'}},{...item,repo:{name:'evil/](x)'}}]);
-  assert.equal(log, '- 2026-01-01 · **PUSH** [demo/ok](https://github.com/demo/ok)');
+  const item = { public:true, type:'PushEvent', created_at:'2026-01-01T00:00:00Z', repo:{name:'ayush-verma-15/Portfolio'} };
+  const log = activity([item,item,{...item,repo:{name:'demo/unlisted'}},{...item,public:false,repo:{name:'hidden/repo'}},{...item,repo:{name:'evil/](x)'}}]);
+  assert.equal(log, '- 2026-01-01 · **PUSH** [ayush-verma-15/Portfolio](https://github.com/ayush-verma-15/Portfolio)');
   const template = 'before<!-- ACTIVITY_START -->old<!-- ACTIVITY_END -->after';
   const updated = insert(template, log);
   assert.equal(updated, template.replace('old','\n\n' + log + '\n\n'));
@@ -39,7 +39,9 @@ test('Public activity excludes unsafe input and keeps surrounding text', () => {
 test('Analytics escape markup and reject partial or private data', () => {
   const profile = { public_repos:1, followers:0 };
   const repo = { name:'demo', private:false, language:'A&B' };
-  assert.ok(stats(profile,[repo]).includes('A&amp;B'));
+  const chart = stats(profile,[repo]);
+  assert.ok(chart.includes('A&amp;B'));
+  assert.ok(chart.includes('AyushOS / Newsly / RailGaadi / Cafelytics'));
   assert.throws(() => stats(profile,[]));
   assert.throws(() => stats(profile,[{ ...repo, private:true }]));
 });

@@ -99,6 +99,9 @@ async function calendar() {
   save('assets/city.svg', city(result.data.user.contributionsCollection.contributionCalendar.weeks));
 }
 
+const projects = JSON.parse(read('data/projects.json'));
+const featured = new Set(projects.map(project => new URL(project.source).pathname.slice(1).toLowerCase()));
+
 // Use only public repository identifiers and our own labels. Never render payload messages.
 export function activity(events) {
   const labels = { PushEvent:'PUSH', CreateEvent:'CREATE', PullRequestEvent:'PR', IssuesEvent:'ISSUE', ReleaseEvent:'RELEASE' };
@@ -109,7 +112,7 @@ export function activity(events) {
     if (typeof name !== "string" || !Number.isFinite(Date.parse(event.created_at))) continue;
     if (event.public !== true || !Object.hasOwn(labels, event.type)) continue;
     if (!/^[A-Za-z0-9-]+\/[A-Za-z0-9_.-]+$/.test(name)) continue;
-    if (name === user + '/' + user) continue;
+    if (!featured.has(name.toLowerCase())) continue;
     const date = new Date(event.created_at).toISOString().slice(0,10);
     const line = `- ${date} · **${labels[event.type]}** [${name}](https://github.com/${name})`;
     if (!lines.includes(line)) lines.push(line);
@@ -141,13 +144,12 @@ export function stats(profile, repos) {
     if (repo.language) languages.set(repo.language, (languages.get(repo.language) || 0) + 1);
   }
   const top = [...languages].sort((a,b) => b[1]-a[1]).slice(0,3);
-  const updated = repos.filter(repo => repo.name !== user).slice(0,3);
-  const names = updated.map(repo => repo.name.slice(0,18)).join(' / ');
+  const names = projects.map(project => project.name).join(' / ');
   const summary = top.map(([lang,n]) => lang.slice(0,16) + ' ' + n).join(' · ');
   return panel('Public GitHub overview', 172, `
     <text x="26" y="39" font-size="23" fill="#93c5fd">${total} public repos · ${languages.size} primary languages</text>
     <text x="26" y="80" font-size="22" fill="#5eead4">${xml(summary)}</text>
-    <text x="26" y="116" font-size="15" fill="#c4b5fd">RECENTLY PUSHED</text>
+    <text x="26" y="116" font-size="15" fill="#c4b5fd">FEATURED PROJECTS</text>
     <text x="26" y="146" font-size="18">${xml(names)}</text>`);
 }
 

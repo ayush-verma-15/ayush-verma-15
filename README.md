@@ -4,7 +4,7 @@
 
 **B.Tech CSE · GLA University, Mathura · 2027**
 
-I build web apps with React and Node.js. My recent work includes enforcing quote approvals and recording café sales. I’m looking for a **backend or full-stack internship** in India.
+I build web apps with React and Node.js. My recent work includes a news reader and a café sales tracker. I’m looking for a **backend or full-stack internship** in India.
 
 [Portfolio](https://ayush-verma-portfolioo.vercel.app/) · [Résumé](https://ayush-verma-portfolioo.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ayush-verma-58990928b/) · [Email](mailto:ayush.verma2_cs23@gla.ac.in) · [GitHub](https://github.com/ayush-verma-15)
 
@@ -16,11 +16,11 @@ Explore my work from a pixel-art desktop with draggable windows and keyboard sea
 
 *React, Next.js, TypeScript* · [Player code](https://github.com/ayush-verma-15/Portfolio/blob/main/components/desktop/MusicPlayer.tsx) · [Launch AyushOS](https://ayush-verma-portfolioo.vercel.app/) · [Screenshot](assets/projects/ayushos.png)
 
-### <img src="assets/icons/flow.svg" alt="" width="28" height="28"> [DealFlow360](https://github.com/ayush-verma-15/dealflow360)
+### <img src="assets/icons/news.svg" alt="" width="28" height="28"> [Newsly](https://github.com/AnujShahdeo2204/News_Portal_G7)
 
-Our team built a sales workflow. I added an API check so finance can't approve a quote before its manager, even when a browser has stale data.
+Our team built a news reader where you can browse six topics, search for a story and save articles to read later.
 
-*Node.js, Express, MongoDB* · [Approval check](https://github.com/ayush-verma-15/dealflow360/commit/80a4b9344a79d3105bd268823e36d1cb7c664313)
+*React, Node.js, Express, MongoDB* · [Bookmark API](https://github.com/AnujShahdeo2204/News_Portal_G7/blob/main/backend/routes/savedRoutes.js) · [Open Newsly](https://newsly-beta.vercel.app/)
 
 ### <img src="assets/icons/train.svg" alt="" width="28" height="28"> [RailGaadi](https://github.com/ayush-verma-15/RailGaadi)
 
@@ -37,9 +37,9 @@ Our team needed a way to track café sales and inventory. I contributed FastAPI 
 <details>
 <summary>Project universe · explore the map</summary>
 
-<picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/universe.svg#play"><img src="assets/universe.svg" width="100%" alt="AyushOS at the center with DealFlow360, RailGaadi and Cafelytics in orbit"></picture>
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/universe.svg#play"><img src="assets/universe.svg" width="100%" alt="AyushOS at the center with Newsly, RailGaadi and Cafelytics in orbit"></picture>
 
-[AyushOS](https://github.com/ayush-verma-15/Portfolio) · [DealFlow360](https://github.com/ayush-verma-15/dealflow360) · [RailGaadi](https://github.com/ayush-verma-15/RailGaadi) · [Cafelytics](https://github.com/rohanengineeringpathx/Cafelytics)
+[AyushOS](https://github.com/ayush-verma-15/Portfolio) · [Newsly](https://github.com/AnujShahdeo2204/News_Portal_G7) · [RailGaadi](https://github.com/ayush-verma-15/RailGaadi) · [Cafelytics](https://github.com/rohanengineeringpathx/Cafelytics)
 
 </details>
 
@@ -82,14 +82,14 @@ Our team needed a way to track café sales and inventory. I contributed FastAPI 
 
 Each building is one GitHub calendar week. More contributions mean taller buildings and brighter windows. Low, unlit roofs mark zero weeks. The newest week on the right may be incomplete. [How the city works](GUIDE.md#city)
 
-![Public repository counts, primary languages and recently pushed repositories](assets/stats.svg)
+![Public repository counts, primary languages and featured projects](assets/stats.svg)
 
-GitHub REST snapshot · Language counts use one primary language per public repository. The last row shows up to three recently pushed repositories, excluding this profile.
+GitHub REST snapshot · Language counts use one primary language per public repository. The last row lists the four featured projects.
 
 ### Recent Engineering Logs
 
 <details>
-<summary>Latest public events · UTC</summary>
+<summary>Featured projects · Latest public events · UTC</summary>
 
 <!-- ACTIVITY_START -->
 

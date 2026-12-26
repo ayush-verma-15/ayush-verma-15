@@ -10,13 +10,14 @@
     "demo": "https://ayush-verma-portfolioo.vercel.app/"
   },
   {
-    "name": "DealFlow360",
-    "icon": "flow",
-    "source": "https://github.com/ayush-verma-15/dealflow360",
-    "description": "Our team built a sales workflow. I added an API check so finance can't approve a quote before its manager, even when a browser has stale data.",
-    "stack": "Node.js, Express, MongoDB",
-    "proof": "https://github.com/ayush-verma-15/dealflow360/commit/80a4b9344a79d3105bd268823e36d1cb7c664313",
-    "label": "Approval check"
+    "name": "Newsly",
+    "icon": "news",
+    "source": "https://github.com/AnujShahdeo2204/News_Portal_G7",
+    "description": "Our team built a news reader where you can browse six topics, search for a story and save articles to read later.",
+    "stack": "React, Node.js, Express, MongoDB",
+    "proof": "https://github.com/AnujShahdeo2204/News_Portal_G7/blob/main/backend/routes/savedRoutes.js",
+    "label": "Bookmark API",
+    "demo": "https://newsly-beta.vercel.app/"
   },
   {
     "name": "RailGaadi",

@@ -33,6 +33,6 @@ The GitHub GraphQL contribution calendar supplies per-day counts. A public event
 
 ## Daily refresh
 
-The morning run also reads GitHub's public REST endpoints for events, the user profile and repositories. Activity shows up to five recent pushes, creations, issues, releases and PR events, grouped by UTC date, type and repository. Only identifiers and fixed labels are printed. No commit messages are used. Primary-language counts omit unclassified repositories. Repository names in the stats panel are shortened after 18 characters.
+The morning run also reads GitHub's public REST endpoints for events, the user profile and repositories. Activity shows up to five recent pushes, creations, issues, releases and PR events, from the repositories in `data/projects.json`, grouped by UTC date, type and repository. Only identifiers and fixed labels are printed. No commit messages are used. Primary-language counts omit unclassified repositories. The last row of the stats panel uses the project names from that same file.
 
 After approval and integration on the default branch, GitHub Actions can run on schedule or manually. The workflow uses the built-in token, stages only four paths, and skips empty commits. Failed generators keep their last valid files. Successful ones can still be saved. A failed step stays visible in Actions. The workflow has no push trigger. Branch protections may require an alternative review process.
