@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Agentic AI Certified Foundations Associate",
+    "issuer": "Oracle",
+    "type": "Certification",
+    "url": "https://ayush-verma-portfolioo.vercel.app/certificates/oracle-agentic-ai.pdf"
+  },
+  {
+    "title": "Oracle Cloud Infrastructure Certified AI Foundations Associate",
+    "issuer": "Oracle",
+    "type": "Certification",
+    "url": "https://ayush-verma-portfolioo.vercel.app/certificates/oracle-ai-foundations.pdf"
+  },
+  {
+    "title": "Google AI Professional Certificate",
+    "issuer": "Google",
+    "type": "Professional certificate",
+    "url": "https://ayush-verma-portfolioo.vercel.app/certificates/google-ai.pdf"
+  },
+  {
+    "title": "Introduction to Generative AI Learning Path",
+    "issuer": "Google Cloud",
+    "type": "Learning path",
+    "url": "https://ayush-verma-portfolioo.vercel.app/certificates/generative-ai-learning-path.pdf"
+  },
+  {
+    "title": "AI Fundamentals",
+    "issuer": "Google",
+    "type": "Course",
+    "url": "https://ayush-verma-portfolioo.vercel.app/certificates/ai-fundamentals.pdf"
+  },
+  {
+    "title": "What Is Generative AI?",
+    "issuer": "LinkedIn Learning",
+    "type": "Course",
+    "url": "https://ayush-verma-portfolioo.vercel.app/certificates/generative-ai.pdf"
+  },
+  {
+    "title": "MongoDB CRUD Operations in Java",
+    "issuer": "MongoDB",
+    "type": "Course",
+    "url": "https://ayush-verma-portfolioo.vercel.app/certificates/mongodb-crud-java.pdf"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "Ayush Verma",
+  "username": "ayush-verma-15",
+  "location": "Mathura, India",
+  "role": "Full Stack Developer",
+  "openToInternships": true,
+  "interests": [
+    "Backend engineering",
+    "Full-stack development",
+    "Artificial intelligence"
+  ],
+  "portfolio": "https://ayush-verma-portfolioo.vercel.app/",
+  "linkedin": "https://www.linkedin.com/in/ayush-verma-58990928b/",
+  "email": "ayush.verma2_cs23@gla.ac.in",
+  "resume": "https://ayush-verma-portfolioo.vercel.app/resume.pdf"
+}

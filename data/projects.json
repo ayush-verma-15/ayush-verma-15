@@ -1,0 +1,39 @@
+[
+  {
+    "name": "AyushOS",
+    "icon": "desk",
+    "source": "https://github.com/ayush-verma-15/Portfolio",
+    "description": "Explore my work from a pixel-art desktop. I shared one audio element between two players so browsing projects never restarts the song.",
+    "stack": "React, Next.js, TypeScript",
+    "proof": "https://github.com/ayush-verma-15/Portfolio/blob/main/components/desktop/MusicPlayer.tsx",
+    "label": "Player code",
+    "demo": "https://ayush-verma-portfolioo.vercel.app/"
+  },
+  {
+    "name": "DealFlow360",
+    "icon": "flow",
+    "source": "https://github.com/ayush-verma-15/dealflow360",
+    "description": "Our team built a sales workflow. I added an API check so finance can't approve a quote before its manager, even when a browser has stale data.",
+    "stack": "Node.js, Express, MongoDB",
+    "proof": "https://github.com/ayush-verma-15/dealflow360/commit/80a4b9344a79d3105bd268823e36d1cb7c664313",
+    "label": "Approval check"
+  },
+  {
+    "name": "RailGaadi",
+    "icon": "train",
+    "source": "https://github.com/ayush-verma-15/RailGaadi",
+    "description": "I connected passenger feedback to MongoDB. I kept login disabled because a booking number alone cannot prove ownership. Delay estimates use rules and some data is simulated.",
+    "stack": "TypeScript, Prisma, MongoDB",
+    "proof": "https://github.com/ayush-verma-15/RailGaadi/commit/ad32baf94391badd8a0cc9d8f6cf42344624a154",
+    "label": "Persistence"
+  },
+  {
+    "name": "Cafelytics",
+    "icon": "cup",
+    "source": "https://github.com/rohanengineeringpathx/Cafelytics",
+    "description": "Our team needed a way to track café sales and inventory. I contributed FastAPI routes and MySQL integration for recording sales and summarizing them.",
+    "stack": "Python, FastAPI, MySQL",
+    "proof": "https://github.com/rohanengineeringpathx/Cafelytics/pull/8",
+    "label": "Merged PR"
+  }
+]

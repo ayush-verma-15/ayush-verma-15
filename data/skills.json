@@ -1,0 +1,39 @@
+{
+  "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "SQL"
+  ],
+  "frontend": [
+    "HTML",
+    "CSS",
+    "React",
+    "Next.js",
+    "Tailwind CSS"
+  ],
+  "backend": [
+    "Node.js",
+    "Express",
+    "FastAPI",
+    "REST APIs"
+  ],
+  "data": [
+    "MongoDB",
+    "MySQL",
+    "Prisma"
+  ],
+  "tools": [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Vercel",
+    "Postman"
+  ],
+  "learning": [
+    "Java practice",
+    "API testing",
+    "Machine learning",
+    "Generative AI"
+  ]
+}

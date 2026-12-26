@@ -1,0 +1,42 @@
+name: Refresh AyushOS
+on:
+  workflow_dispatch: {} # Manual refresh on the default branch
+  schedule:
+    - cron: '30 0 * * *' # 06:00 IST, refresh all panels
+    - cron: '30 6,12,15 * * *' # 12:00, 18:00, 21:00 IST
+permissions:
+  contents: write # Read the checkout and push only generated files
+concurrency:
+  group: ayushos-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm test
+      - name: Generate profile files
+        id: generate
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [[ "$SCHEDULE" == "30 6,12,15 * * *" ]]; then
+            npm run banner
+          else
+            npm run update
+          fi
+      # A failed API leaves its own file intact. Publish other successful panels.
+      - name: Save only changed snapshots
+        if: always() && steps.generate.outcome != 'skipped' && !cancelled()
+        run: |
+          git add README.md assets/banner.svg assets/city.svg assets/stats.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh AyushOS snapshots"
+          git push

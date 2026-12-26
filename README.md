@@ -1,27 +1,254 @@
+[![AyushOS — Living Developer Workspace. A pixel-art desk overlooking the city.](assets/banner.svg)](https://ayush-verma-portfolioo.vercel.app/)
+
 # Hi, I'm Ayush Verma
 
-I'm a **B.Tech CSE student at GLA University, Mathura (2027)**. I build web apps with React and Node.js, and I'm looking for a **full-stack or backend internship**.
+**B.Tech CSE · GLA University, Mathura · 2027**
 
-[Open my portfolio](https://ayush-verma-portfolioo.vercel.app/) · [Résumé](https://ayush-verma-portfolioo.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ayush-verma-58990928b/)
+I build full-stack apps and enjoy figuring out what an API should do when things go wrong. I'm looking for a **backend or full-stack internship** in India.
 
-## Three things I've built
+[Portfolio](https://ayush-verma-portfolioo.vercel.app/) · [Résumé](https://ayush-verma-portfolioo.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ayush-verma-58990928b/) · [Email](mailto:ayush.verma2_cs23@gla.ac.in) · [GitHub](https://github.com/ayush-verma-15)
 
-### [AyushOS](https://github.com/ayush-verma-15/Portfolio) · [Try it on your phone](https://ayush-verma-portfolioo.vercel.app/)
+![Personal profile card for Ayush Verma, full stack developer, open to internships](assets/identity.svg)
 
-I wanted visitors to explore my work without losing their place. I built a pixel-art desktop with a window manager and keyboard search. The mini player and full player [share one audio element](https://github.com/ayush-verma-15/Portfolio/blob/main/components/desktop/MusicPlayer.tsx), so minimizing a window keeps the music playing.
+## Installed Applications
 
-*Next.js · React · TypeScript*
+### <img src="assets/icons/desk.svg" alt="" width="28" height="28"> [AyushOS](https://github.com/ayush-verma-15/Portfolio)
 
-### [DealFlow360](https://github.com/ayush-verma-15/dealflow360) · Team project
+Explore my work from a pixel-art desktop with draggable windows and keyboard search. I shared one audio element between two players so browsing projects never restarts the song.
 
-A sales quote needs approval from several people. I [added an API check](https://github.com/ayush-verma-15/dealflow360/commit/80a4b9344a79d3105bd268823e36d1cb7c664313) that stops finance from approving a quote while the manager's decision is pending. Enforcing the order on the server keeps the rule in place even if the browser shows an outdated status.
+*React, Next.js, TypeScript* · [Player code](https://github.com/ayush-verma-15/Portfolio/blob/main/components/desktop/MusicPlayer.tsx) · [Launch AyushOS](https://ayush-verma-portfolioo.vercel.app/) · [Screenshot](assets/projects/ayushos.png)
 
-*Node.js · Express · MongoDB*
+### <img src="assets/icons/flow.svg" alt="" width="28" height="28"> [DealFlow360](https://github.com/ayush-verma-15/dealflow360)
 
-### [RailGaadi](https://github.com/ayush-verma-15/RailGaadi) · [View tests](https://github.com/ayush-verma-15/RailGaadi/blob/main/lib/railgaadi.test.ts)
+Our team built a sales workflow. I added an API check so finance can't approve a quote before its manager, even when a browser has stale data.
 
-I [connected passenger complaints and reviews to MongoDB](https://github.com/ayush-verma-15/RailGaadi/commit/ad32baf94391badd8a0cc9d8f6cf42344624a154). I also [kept passenger login disabled](https://github.com/ayush-verma-15/RailGaadi/commit/b968c47fc3022a48580e801ec55ae190f0df8eeb) because a booking reference alone doesn't prove who owns the ticket.
+*Node.js, Express, MongoDB* · [Approval check](https://github.com/ayush-verma-15/dealflow360/commit/80a4b9344a79d3105bd268823e36d1cb7c664313)
 
-*Next.js · TypeScript · Prisma · MongoDB*
+### <img src="assets/icons/train.svg" alt="" width="28" height="28"> [RailGaadi](https://github.com/ayush-verma-15/RailGaadi)
 
-I'm currently [practicing backend development](https://github.com/ayush-verma-15/daily-backend-progress) and learning how to test API edge cases.
+I connected passenger feedback to MongoDB. I kept login disabled because a booking number alone cannot prove ownership. Delay estimates use rules and some data is simulated.
+
+*Next.js, TypeScript, Prisma, MongoDB* · [Tests](https://github.com/ayush-verma-15/RailGaadi/blob/main/lib/railgaadi.test.ts) · [Persistence](https://github.com/ayush-verma-15/RailGaadi/commit/ad32baf94391badd8a0cc9d8f6cf42344624a154) · [Login decision](https://github.com/ayush-verma-15/RailGaadi/commit/b968c47fc3022a48580e801ec55ae190f0df8eeb)
+
+### <img src="assets/icons/cup.svg" alt="" width="28" height="28"> [Cafelytics](https://github.com/rohanengineeringpathx/Cafelytics)
+
+Our team needed a way to track café sales and inventory. I contributed FastAPI routes and MySQL integration for recording sales and summarizing them.
+
+*Python, FastAPI, MySQL* · [Merged PR](https://github.com/rohanengineeringpathx/Cafelytics/pull/8)
+
+<details>
+<summary>Project universe · explore the map</summary>
+
+![AyushOS at the center with DealFlow360, RailGaadi and Cafelytics in orbit](assets/universe.svg)
+
+[AyushOS](https://github.com/ayush-verma-15/Portfolio) · [DealFlow360](https://github.com/ayush-verma-15/dealflow360) · [RailGaadi](https://github.com/ayush-verma-15/RailGaadi) · [Cafelytics](https://github.com/rohanengineeringpathx/Cafelytics)
+
+</details>
+
+## System dependencies
+
+`$ ayush --list-dependencies`
+
+| Package | Used in projects |
+| --- | --- |
+| <img src="assets/icons/code.svg" alt="" width="20" height="20"> Languages | JavaScript · TypeScript · Python · SQL |
+| <img src="assets/icons/desk.svg" alt="" width="20" height="20"> Frontend | HTML · CSS · React · Next.js · Tailwind CSS |
+| <img src="assets/icons/tools.svg" alt="" width="20" height="20"> Backend | Node.js · Express · FastAPI · REST APIs |
+| <img src="assets/icons/db.svg" alt="" width="20" height="20"> Data | MongoDB · MySQL · Prisma |
+
+**Learning** · Java practice · API testing · Machine learning · Generative AI. I'm [practicing backend development](https://github.com/ayush-verma-15/daily-backend-progress) and testing edge cases.
+
+## <img src="assets/icons/quest.svg" alt="" width="24" height="24"> Developer Quest Log
+
+- [x] Ship a [desktop portfolio](https://ayush-verma-portfolioo.vercel.app/) that works on a phone
+- [x] Contribute [sales APIs](https://github.com/rohanengineeringpathx/Cafelytics/pull/7) to a team project
+- [ ] Practice testing API failures and concurrent requests
+- [ ] Find an internship where I can build and review software with a team
+
+**Inventory** · Git · GitHub · VS Code · Vercel · Postman
+
+<details>
+<summary><img src="assets/icons/trophy.svg" alt="" width="20" height="20"> Achievements Unlocked · 7 credentials</summary>
+
+- [Agentic AI Certified Foundations Associate](https://ayush-verma-portfolioo.vercel.app/certificates/oracle-agentic-ai.pdf) — Oracle · Certification
+- [Oracle Cloud Infrastructure Certified AI Foundations Associate](https://ayush-verma-portfolioo.vercel.app/certificates/oracle-ai-foundations.pdf) — Oracle · Certification
+- [Google AI Professional Certificate](https://ayush-verma-portfolioo.vercel.app/certificates/google-ai.pdf) — Google · Professional certificate
+- [Introduction to Generative AI Learning Path](https://ayush-verma-portfolioo.vercel.app/certificates/generative-ai-learning-path.pdf) — Google Cloud · Learning path
+- [AI Fundamentals](https://ayush-verma-portfolioo.vercel.app/certificates/ai-fundamentals.pdf) — Google · Course
+- [What Is Generative AI?](https://ayush-verma-portfolioo.vercel.app/certificates/generative-ai.pdf) — LinkedIn Learning · Course
+- [MongoDB CRUD Operations in Java](https://ayush-verma-portfolioo.vercel.app/certificates/mongodb-crud-java.pdf) — MongoDB · Course
+
+</details>
+
+## Developer City
+
+![32 weekly buildings from the GitHub contribution calendar](assets/city.svg)
+
+Each building is one GitHub calendar week. More contributions mean taller buildings and brighter windows. Low, unlit roofs mark zero weeks. The newest week on the right may be incomplete. [How the city works](GUIDE.md#city)
+
+![Public repositories, followers, primary languages and recently pushed repositories](assets/stats.svg)
+
+GitHub REST snapshot · Language counts use one primary language per public repository. The last row shows up to three recently pushed repositories, excluding this profile.
+
+### Recent Engineering Logs
+
+<!-- ACTIVITY_START -->
+
+- 2026-12-25 · **PUSH** [ayush-verma-15/Portfolio](https://github.com/ayush-verma-15/Portfolio)
+- 2026-12-25 · **CREATE** [ayush-verma-15/Portfolio](https://github.com/ayush-verma-15/Portfolio)
+- 2026-12-17 · **PUSH** [ayush-verma-15/RailGaadi](https://github.com/ayush-verma-15/RailGaadi)
+- 2026-12-03 · **PUSH** [ayush-verma-15/RailGaadi](https://github.com/ayush-verma-15/RailGaadi)
+- 2026-12-02 · **PUSH** [rohanengineeringpathx/Cafelytics](https://github.com/rohanengineeringpathx/Cafelytics)
+
+<!-- ACTIVITY_END -->
+
+Public events can lag or be incomplete. Similar events on the same day appear once. Profile refreshes are excluded.
+
+## Inside AyushOS
+
+![Decorative boot sequence introducing projects, profile and skills](assets/terminal.svg)
+
+**API notebook** · These are examples of local JSON responses. No public API is running. The boot screen is an illustration.
+
+<details>
+<summary><code>GET /api/v1/about</code></summary>
+
+Example · `200 OK` · [Full JSON](data/about.json)
+
+```json
+{
+  "name": "Ayush Verma",
+  "username": "ayush-verma-15",
+  "location": "Mathura, India",
+  "role": "Full Stack Developer",
+  "openToInternships": true,
+  "interests": [
+    "Backend engineering",
+    "Full-stack development",
+    "Artificial intelligence"
+  ],
+  "portfolio": "https://ayush-verma-portfolioo.vercel.app/",
+  "linkedin": "https://www.linkedin.com/in/ayush-verma-58990928b/",
+  "email": "ayush.verma2_cs23@gla.ac.in",
+  "resume": "https://ayush-verma-portfolioo.vercel.app/resume.pdf"
+}
+```
+
+</details>
+
+<details>
+<summary><code>GET /api/v1/skills</code></summary>
+
+Example · `200 OK` · [Full JSON](data/skills.json)
+
+```json
+{
+  "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "SQL"
+  ],
+  "frontend": [
+    "HTML",
+    "CSS",
+    "React",
+    "Next.js",
+    "Tailwind CSS"
+  ],
+  "backend": [
+    "Node.js",
+    "Express",
+    "FastAPI",
+    "REST APIs"
+  ],
+  "data": [
+    "MongoDB",
+    "MySQL",
+    "Prisma"
+  ],
+  "tools": [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Vercel",
+    "Postman"
+  ],
+  "learning": [
+    "Java practice",
+    "API testing",
+    "Machine learning",
+    "Generative AI"
+  ]
+}
+```
+
+</details>
+
+<details>
+<summary><code>GET /api/v1/projects</code></summary>
+
+Example · `200 OK` · [Full JSON](data/projects.json)
+
+```json
+[
+  {
+    "name": "AyushOS",
+    "icon": "desk",
+    "source": "https://github.com/ayush-verma-15/Portfolio",
+    "description": "Explore my work from a pixel-art desktop with draggable windows and keyboard search. I shared one audio element between two players so browsing projects never restarts the song.",
+    "stack": "React, Next.js, TypeScript",
+    "proof": "https://github.com/ayush-verma-15/Portfolio/blob/main/components/desktop/MusicPlayer.tsx",
+    "label": "Player code",
+    "demo": "https://ayush-verma-portfolioo.vercel.app/"
+  }
+]
+```
+
+</details>
+
+<details>
+<summary><code>GET /api/v1/education</code></summary>
+
+Example · `200 OK` · [Full JSON](data/education.json)
+
+```json
+{
+  "degree": "B.Tech Computer Science and Engineering",
+  "university": "GLA University, Mathura",
+  "graduation": 2027
+}
+```
+
+</details>
+
+<details>
+<summary><code>GET /api/v1/certifications</code></summary>
+
+Example · `200 OK` · [Full JSON](data/certifications.json)
+
+```json
+[
+  {
+    "title": "Agentic AI Certified Foundations Associate",
+    "issuer": "Oracle",
+    "type": "Certification",
+    "url": "https://ayush-verma-portfolioo.vercel.app/certificates/oracle-agentic-ai.pdf"
+  }
+]
+```
+
+</details>
+
+<details>
+<summary><code>GET /api/v1/activity</code></summary>
+
+[Read the latest public event snapshot](#recent-engineering-logs). This view exists only in the README.
+
+</details>
+
+[Explore the scripts and schedule](GUIDE.md)
+
+[![Launch the interactive AyushOS portfolio](assets/footer.svg)](https://ayush-verma-portfolioo.vercel.app/)
+
+**[Launch AyushOS](https://ayush-verma-portfolioo.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/ayush-verma-58990928b/) · [Résumé](https://ayush-verma-portfolioo.vercel.app/resume.pdf) · [Email](mailto:ayush.verma2_cs23@gla.ac.in)

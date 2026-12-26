@@ -1,0 +1,13 @@
+{
+  "name": "ayushos-workspace",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "banner": "node scripts/update.js banner",
+    "update": "node scripts/update.js",
+    "test": "node --test scripts/check.js"
+  }
+}
