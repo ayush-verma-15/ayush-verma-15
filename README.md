@@ -1,4 +1,4 @@
-[![AyushOS — Living Developer Workspace. A pixel-art desk overlooking the city.](assets/banner.svg)](https://ayush-verma-portfolioo.vercel.app/)
+<a href="https://ayush-verma-portfolioo.vercel.app/"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/banner.svg#play"><img src="assets/banner.svg" width="100%" alt="AyushOS — Living Developer Workspace. A pixel-art desk overlooking the city."></picture></a>
 
 # Hi, I'm Ayush Verma
 
@@ -37,7 +37,7 @@ Our team needed a way to track café sales and inventory. I contributed FastAPI 
 <details>
 <summary>Project universe · explore the map</summary>
 
-![AyushOS at the center with DealFlow360, RailGaadi and Cafelytics in orbit](assets/universe.svg)
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/universe.svg#play"><img src="assets/universe.svg" width="100%" alt="AyushOS at the center with DealFlow360, RailGaadi and Cafelytics in orbit"></picture>
 
 [AyushOS](https://github.com/ayush-verma-15/Portfolio) · [DealFlow360](https://github.com/ayush-verma-15/dealflow360) · [RailGaadi](https://github.com/ayush-verma-15/RailGaadi) · [Cafelytics](https://github.com/rohanengineeringpathx/Cafelytics)
 
@@ -78,7 +78,7 @@ Our team needed a way to track café sales and inventory. I contributed FastAPI 
 
 ## Developer City
 
-![32 weekly buildings from the GitHub contribution calendar](assets/city.svg)
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/city.svg#play"><img src="assets/city.svg" width="100%" alt="32 weekly buildings from the GitHub contribution calendar"></picture>
 
 Each building is one GitHub calendar week. More contributions mean taller buildings and brighter windows. Low, unlit roofs mark zero weeks. The newest week on the right may be incomplete. [How the city works](GUIDE.md#city)
 
@@ -110,12 +110,12 @@ Public events can lag or be incomplete. Similar events on the same day appear on
 <details>
 <summary>Player card · Ayush Verma</summary>
 
-![Personal profile card for Ayush Verma, full stack developer, open to internships](assets/identity.svg)
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/identity.svg#play"><img src="assets/identity.svg" width="100%" alt="Personal profile card for Ayush Verma, full stack developer, open to internships"></picture>
 
 </details>
 
 
-![Decorative boot sequence introducing projects, profile and skills](assets/terminal.svg)
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/terminal.svg#play"><img src="assets/terminal.svg" width="100%" alt="Decorative boot sequence introducing projects, profile and skills"></picture>
 
 <details>
 <summary>API notebook · example responses</summary>
@@ -263,6 +263,6 @@ Example · `200 OK` · [Full JSON](data/certifications.json)
 
 [Explore the scripts and schedule](GUIDE.md)
 
-[![Launch the interactive AyushOS portfolio](assets/footer.svg)](https://ayush-verma-portfolioo.vercel.app/)
+<a href="https://ayush-verma-portfolioo.vercel.app/"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/footer.svg#play"><img src="assets/footer.svg" width="100%" alt="Launch the interactive AyushOS portfolio"></picture></a>
 
 **[Launch AyushOS](https://ayush-verma-portfolioo.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/ayush-verma-58990928b/) · [Résumé](https://ayush-verma-portfolioo.vercel.app/resume.pdf) · [Email](mailto:ayush.verma2_cs23@gla.ac.in)

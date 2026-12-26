@@ -12,6 +12,10 @@ Use Node.js 22 or newer. There are no dependencies to install.
 
 Update public fields in `data/` and the matching human-written sections in README together. The JSON examples are static. The only automatically edited README region is between the two activity markers.
 
+## Motion
+
+Some browsers report reduced motion inside an embedded SVG even when the page allows motion. Each picture selects the same file with the #play fragment when the page allows animation. The SVG root then matches :target. The plain fallback respects reduced motion. Test both settings on the profile page.
+
 ## Clock
 
 India uses UTC + 05:30 year-round. Subtract five hours and thirty minutes from the local boundary to get the workflow schedule.

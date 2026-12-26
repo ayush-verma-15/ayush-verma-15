@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" role="img">
+<svg id="play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" role="img">
 <title>AyushOS • MORNING in India. A developer at two monitors overlooking a city.</title>
-<style>text{font-family:monospace;fill:#e6edf3}.mint{fill:#63f4c6}.lilac{fill:#c4b5fd}.blue{fill:#79c0ff}@keyframes blink{to{opacity:.2}}@keyframes float{to{transform:translateY(-4px)}}@media(prefers-reduced-motion:no-preference){.blink{animation:blink 2s infinite alternate}.float{animation:float 3s ease-in-out infinite alternate}.cloud{animation:drift 15s ease-in-out infinite alternate}.rain{animation:fall 1.7s linear infinite}.screen{animation:pulse 3s infinite alternate}}@keyframes drift{to{transform:translateX(15px)}}@keyframes fall{to{transform:translate(-6px,20px);opacity:0}}@keyframes pulse{to{opacity:.1}}</style>
+<style>text{font-family:monospace;fill:#e6edf3}.mint{fill:#63f4c6}.lilac{fill:#c4b5fd}.blue{fill:#79c0ff}@keyframes blink{to{opacity:.2}}@keyframes float{to{transform:translateY(-4px)}}.blink{animation:blink 2s infinite alternate}.float{animation:float 3s ease-in-out infinite alternate}.cloud{animation:drift 15s ease-in-out infinite alternate}.rain{animation:fall 1.7s linear infinite}.screen{animation:pulse 3s infinite alternate}@media(prefers-reduced-motion:reduce){svg:not(:target) *{animation:none!important}}@keyframes drift{to{transform:translateX(15px)}}@keyframes fall{to{transform:translate(-6px,20px);opacity:0}}@keyframes pulse{to{opacity:.1}}</style>
 <defs>
 <linearGradient id="sky" x2="0" y2="1">
 <stop stop-color="#58baf6"/>

@@ -55,7 +55,7 @@ function xml(text) {
 }
 
 function panel(title, height, art) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 ${height}" role="img">
+  return `<svg${art.includes("@keyframes") ? ' id="play"' : ""} xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 ${height}" role="img">
 <title>${xml(title)}</title>
 <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#080d19"/><stop offset="1" stop-color="#28204d"/></linearGradient></defs>
 <rect width="840" height="${height}" rx="18" fill="url(#sky)"/>
@@ -64,7 +64,7 @@ function panel(title, height, art) {
 
 export function city(weeks) {
   if (!Array.isArray(weeks) || weeks.length < 32) throw Error('Incomplete calendar');
-  let art = '<style>@media(prefers-reduced-motion:no-preference){.glint{animation:glow 4s infinite alternate}}@keyframes glow{to{opacity:.5}}</style>';
+  let art = '<style>.glint{animation:glow 4s infinite alternate}@media(prefers-reduced-motion:reduce){svg:not(:target) *{animation:none!important}}@keyframes glow{to{opacity:.5}}</style>';
   for (let i = 0; i < 52; i++) {
     art += `<circle cx="${i*133%810+15}" cy="${i*37%90+14}" r="1.2" fill="#afbbed"/>`;
   }
