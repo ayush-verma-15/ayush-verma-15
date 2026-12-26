@@ -43,3 +43,10 @@ test('Analytics escape markup and reject partial or private data', () => {
   assert.throws(() => stats(profile,[]));
   assert.throws(() => stats(profile,[{ ...repo, private:true }]));
 });
+
+test('Reject repeated pages and missing language fields, allow unclassified repos', () => {
+  const repo = { name:'one', private:false, language:null };
+  assert.throws(() => stats({ public_repos:2 }, [repo,repo]), /Duplicate/);
+  assert.throws(() => stats({ public_repos:1 }, [{ name:'one', private:false }]), /Invalid/);
+  assert.match(stats({ public_repos:1 }, [repo]), /0 primary languages/);
+});

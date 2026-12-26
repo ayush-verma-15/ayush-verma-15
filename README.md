@@ -4,17 +4,15 @@
 
 **B.Tech CSE · GLA University, Mathura · 2027**
 
-I build full-stack apps and enjoy figuring out what an API should do when things go wrong. I'm looking for a **backend or full-stack internship** in India.
+I build web apps with React and Node.js. My recent work includes enforcing quote approvals and recording café sales. I’m looking for a **backend or full-stack internship** in India.
 
 [Portfolio](https://ayush-verma-portfolioo.vercel.app/) · [Résumé](https://ayush-verma-portfolioo.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/ayush-verma-58990928b/) · [Email](mailto:ayush.verma2_cs23@gla.ac.in) · [GitHub](https://github.com/ayush-verma-15)
-
-![Personal profile card for Ayush Verma, full stack developer, open to internships](assets/identity.svg)
 
 ## Installed Applications
 
 ### <img src="assets/icons/desk.svg" alt="" width="28" height="28"> [AyushOS](https://github.com/ayush-verma-15/Portfolio)
 
-Explore my work from a pixel-art desktop with draggable windows and keyboard search. I shared one audio element between two players so browsing projects never restarts the song.
+Explore my work from a pixel-art desktop with draggable windows and keyboard search. The mini player and full player share one audio element, so switching windows keeps the song playing.
 
 *React, Next.js, TypeScript* · [Player code](https://github.com/ayush-verma-15/Portfolio/blob/main/components/desktop/MusicPlayer.tsx) · [Launch AyushOS](https://ayush-verma-portfolioo.vercel.app/) · [Screenshot](assets/projects/ayushos.png)
 
@@ -45,11 +43,9 @@ Our team needed a way to track café sales and inventory. I contributed FastAPI 
 
 </details>
 
-## System dependencies
+## Tech stack
 
-`$ ayush --list-dependencies`
-
-| Package | Used in projects |
+| Area | Used in projects |
 | --- | --- |
 | <img src="assets/icons/code.svg" alt="" width="20" height="20"> Languages | JavaScript · TypeScript · Python · SQL |
 | <img src="assets/icons/desk.svg" alt="" width="20" height="20"> Frontend | HTML · CSS · React · Next.js · Tailwind CSS |
@@ -86,11 +82,14 @@ Our team needed a way to track café sales and inventory. I contributed FastAPI 
 
 Each building is one GitHub calendar week. More contributions mean taller buildings and brighter windows. Low, unlit roofs mark zero weeks. The newest week on the right may be incomplete. [How the city works](GUIDE.md#city)
 
-![Public repositories, followers, primary languages and recently pushed repositories](assets/stats.svg)
+![Public repository counts, primary languages and recently pushed repositories](assets/stats.svg)
 
 GitHub REST snapshot · Language counts use one primary language per public repository. The last row shows up to three recently pushed repositories, excluding this profile.
 
 ### Recent Engineering Logs
+
+<details>
+<summary>Latest public events · UTC</summary>
 
 <!-- ACTIVITY_START -->
 
@@ -104,11 +103,24 @@ GitHub REST snapshot · Language counts use one primary language per public repo
 
 Public events can lag or be incomplete. Similar events on the same day appear once. Profile refreshes are excluded.
 
+</details>
+
 ## Inside AyushOS
+
+<details>
+<summary>Player card · Ayush Verma</summary>
+
+![Personal profile card for Ayush Verma, full stack developer, open to internships](assets/identity.svg)
+
+</details>
+
 
 ![Decorative boot sequence introducing projects, profile and skills](assets/terminal.svg)
 
-**API notebook** · These are examples of local JSON responses. No public API is running. The boot screen is an illustration.
+<details>
+<summary>API notebook · example responses</summary>
+
+These are local examples. The boot screen is an illustration and no public API is running.
 
 <details>
 <summary><code>GET /api/v1/about</code></summary>
@@ -196,7 +208,7 @@ Example · `200 OK` · [Full JSON](data/projects.json)
     "name": "AyushOS",
     "icon": "desk",
     "source": "https://github.com/ayush-verma-15/Portfolio",
-    "description": "Explore my work from a pixel-art desktop with draggable windows and keyboard search. I shared one audio element between two players so browsing projects never restarts the song.",
+    "description": "Explore my work from a pixel-art desktop with draggable windows and keyboard search. The mini player and full player share one audio element, so switching windows keeps the song playing.",
     "stack": "React, Next.js, TypeScript",
     "proof": "https://github.com/ayush-verma-15/Portfolio/blob/main/components/desktop/MusicPlayer.tsx",
     "label": "Player code",
@@ -244,6 +256,8 @@ Example · `200 OK` · [Full JSON](data/certifications.json)
 <summary><code>GET /api/v1/activity</code></summary>
 
 [Read the latest public event snapshot](#recent-engineering-logs). This view exists only in the README.
+
+</details>
 
 </details>
 

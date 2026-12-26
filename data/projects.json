@@ -3,7 +3,7 @@
     "name": "AyushOS",
     "icon": "desk",
     "source": "https://github.com/ayush-verma-15/Portfolio",
-    "description": "Explore my work from a pixel-art desktop. I shared one audio element between two players so browsing projects never restarts the song.",
+    "description": "Explore my work from a pixel-art desktop with draggable windows and keyboard search. The mini player and full player share one audio element, so switching windows keeps the song playing.",
     "stack": "React, Next.js, TypeScript",
     "proof": "https://github.com/ayush-verma-15/Portfolio/blob/main/components/desktop/MusicPlayer.tsx",
     "label": "Player code",

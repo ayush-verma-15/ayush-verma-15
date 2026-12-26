@@ -133,20 +133,20 @@ async function logs() {
 
 export function stats(profile, repos) {
   const total = count(profile.public_repos);
-  const followers = count(profile.followers);
+  if (new Set(repos.map(repo => repo.name)).size !== repos.length) throw Error('Duplicate repository');
   if (!repos.length || repos.length !== total) throw Error('Incomplete repository list');
   const languages = new Map();
   for (const repo of repos) {
-    if (repo.private !== false) throw Error('Expected public repository');
+    if (repo.private !== false || !repo.name || repo.language === undefined) throw Error('Invalid public repository');
     if (repo.language) languages.set(repo.language, (languages.get(repo.language) || 0) + 1);
   }
   const top = [...languages].sort((a,b) => b[1]-a[1]).slice(0,3);
   const updated = repos.filter(repo => repo.name !== user).slice(0,3);
   const names = updated.map(repo => repo.name.slice(0,18)).join(' / ');
-  const summary = top.map(([lang,n]) => lang + ' ' + n).join('   ');
+  const summary = top.map(([lang,n]) => lang.slice(0,16) + ' ' + n).join(' · ');
   return panel('Public GitHub overview', 172, `
-    <text x="26" y="39" font-size="23" fill="#93c5fd">${total} public repos · ${followers} followers</text>
-    <text x="26" y="80" font-size="19" fill="#5eead4">${xml(summary)}</text>
+    <text x="26" y="39" font-size="23" fill="#93c5fd">${total} public repos · ${languages.size} primary languages</text>
+    <text x="26" y="80" font-size="22" fill="#5eead4">${xml(summary)}</text>
     <text x="26" y="116" font-size="15" fill="#c4b5fd">RECENTLY PUSHED</text>
     <text x="26" y="146" font-size="18">${xml(names)}</text>`);
 }
